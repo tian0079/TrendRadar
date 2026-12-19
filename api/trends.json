@@ -1,36 +1,69 @@
 {
-  "generated_at": "2026-08-20T07:20:04.240642+08:00",
-  "total_titles_processed": 314,
+  "generated_at": "2026-12-19T23:34:58.592861+08:00",
+  "total_titles_processed": 310,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 2,
+      "match_count": 5,
       "titles": [
         {
-          "title": "为什么七夕朋友圈秀恩爱的变少了",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%83%E5%A4%95%E6%9C%8B%E5%8F%8B%E5%9C%88%E7%A7%80%E6%81%A9%E7%88%B1%E7%9A%84%E5%8F%98%E5%B0%91%E4%BA%86&t=31&band_rank=9&Refer=top",
-          "source": "微博",
+          "title": "广东为什么能降到零下6度",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B9%BF%E4%B8%9C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E9%99%8D%E5%88%B0%E9%9B%B6%E4%B8%8B6%E5%BA%A6",
+          "source": "bilibili 热搜",
           "ranks": [
             9
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时19分 ~ 07时20分]"
+          "appearance_count": 1,
+          "time_info": "23时34分"
         },
         {
-          "title": "国产综艺为什么总是出现各种“学”",
-          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E7%BB%BC%E8%89%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E6%80%BB%E6%98%AF%E5%87%BA%E7%8E%B0%E5%90%84%E7%A7%8D%E2%80%9C%E5%AD%A6%E2%80%9D",
-          "source": "百度热搜",
+          "title": "为什么有些人存款已经有 50 万了，买一杯 20 元的奶茶还是要犹豫半天？",
+          "url": "https://www.zhihu.com/question/2113663642373837377",
+          "source": "知乎",
           "ranks": [
-            26
+            12
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时19分 ~ 07时20分]"
+          "appearance_count": 1,
+          "time_info": "23时34分"
+        },
+        {
+          "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
+          "url": "https://www.zhihu.com/question/2116642261735949983",
+          "source": "知乎",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "23时34分"
+        },
+        {
+          "title": "为什么聊天时「反复追问细节」会让人不舒服？",
+          "url": "https://www.zhihu.com/question/2115052613112813529",
+          "source": "知乎",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "23时34分"
+        },
+        {
+          "title": "为什么寄生生物普遍都很丑？",
+          "url": "https://www.zhihu.com/question/2046140028510852985",
+          "source": "知乎",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "23时34分"
         }
       ]
     }
   ],
-  "report_image_url": "https://joyce677.github.io/TrendRadar/img/news.jpg"
+  "report_image_url": "https://tian0079.github.io/TrendRadar/img/news.jpg"
 }
