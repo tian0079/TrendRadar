@@ -2,24 +2,32 @@ name: Hot News Crawler
 
 on:
   schedule:
-    # 我们使用的是 github 官方提供的资源来进行的推送，而每个账号的资源是限额的，为了不被官方判定为滥用而面临封号的风险，不建议比半小时更低
-    - cron: "0 * * * *" # 每小时整点运行一次(实际有偏差) 或者 "*/30 * * * *" (每半小时执行一次) 或者 "*/30 0-14 * * *"(每天早上 8 点到晚上 10 点期间，每半小时运行一次)
+    # GitHub 对定时任务的触发有延迟，整点只是大致时间
+    - cron: "0 * * * *"
   workflow_dispatch:
 
-# 添加权限设置
 permissions:
   contents: write
+
+# 避免上一次还没结束、下一次又开始导致互相覆盖
+concurrency:
+  group: trendradar-crawler
+  cancel-in-progress: false
 
 jobs:
   crawl:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: "3.9"
 
@@ -32,19 +40,14 @@ jobs:
       - name: Verify required files
         run: |
           echo "🔍 检查必需的配置文件..."
-
           if [ ! -f config/config.yaml ]; then
-            echo "❌ 错误: config/config.yaml 文件不存在"
-            echo "请参考项目文档创建配置文件"
+            echo "❌ config/config.yaml 不存在"
             exit 1
           fi
-
           if [ ! -f config/frequency_words.txt ]; then
-            echo "❌ 错误: config/frequency_words.txt 文件不存在"
-            echo "请参考项目文档创建频率词配置文件"
+            echo "❌ config/frequency_words.txt 不存在"
             exit 1
           fi
-
           echo "✅ 配置文件检查通过"
 
       - name: Run crawler
@@ -57,9 +60,47 @@ jobs:
           GITHUB_ACTIONS: true
         run: python main.py
 
+      # 如果仓库的 Workflow permissions 无法改成读写，可在
+      # Settings → Secrets and variables → Actions 新建 Secret: GH_PAT
+      # （Fine-grained PAT，勾选本仓库 Contents: read/write），
+      # 下面的脚本会自动改用它来推送。
       - name: Commit and push if changes
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
         run: |
-          git config --global user.name 'GitHub Actions'
-          git config --global user.email 'actions@github.com'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -n "$GH_PAT" ]; then
+            git remote set-url origin "https://x-access-token:${GH_PAT}@github.com/${GITHUB_REPOSITORY}.git"
+            echo "使用 GH_PAT 推送"
+          else
+            echo "使用默认 GITHUB_TOKEN 推送"
+          fi
+
           git add -A
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update by GitHub Actions at $(TZ=Asia/Shanghai date)" && git push)
+          if git diff --staged --quiet; then
+            echo "没有需要提交的变化，跳过推送"
+            exit 0
+          fi
+
+          git status --short | head -50
+          git commit -m "Auto update by GitHub Actions at $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S %Z')"
+
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "推送成功"
+              exit 0
+            fi
+            echo "第 $i 次推送失败，尝试同步远端后重试..."
+            git fetch origin main
+            if git rebase origin/main; then
+              continue
+            fi
+            echo "自动变基出现冲突，放弃本次自动推送"
+            git rebase --abort || true
+            exit 1
+          done
+
+          echo "推送连续失败，请检查仓库权限 / Branch protection / Secret GH_PAT"
+          exit 1
