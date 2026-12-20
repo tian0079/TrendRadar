@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T06:41:41.890626+08:00",
-  "total_titles_processed": 372,
+  "generated_at": "2026-12-20T09:36:03.893696+08:00",
+  "total_titles_processed": 499,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 5,
+      "match_count": 6,
       "titles": [
         {
           "title": "广东为什么能降到零下6度",
@@ -13,11 +13,12 @@
           "source": "bilibili 热搜",
           "ranks": [
             7,
-            2
+            2,
+            26
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时27分 ~ 06时41分]"
+          "appearance_count": 4,
+          "time_info": "[03时27分 ~ 09时36分]"
         },
         {
           "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
@@ -25,11 +26,23 @@
           "source": "知乎",
           "ranks": [
             17,
-            19
+            19,
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时27分 ~ 09时36分]"
+        },
+        {
+          "title": "为什么刘德华始终在香港娱乐圈中心",
+          "url": "https://www.toutiao.com/trending/7721137452492000787/",
+          "source": "今日头条",
+          "ranks": [
+            12
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时27分 ~ 06时41分]"
+          "time_info": "[09时35分 ~ 09时36分]"
         },
         {
           "title": "为什么聊天时「反复追问细节」会让人不舒服？",
@@ -60,7 +73,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时41分"
         }
