@@ -1,12 +1,25 @@
 {
-  "generated_at": "2026-12-21T06:03:00.030389+08:00",
-  "total_titles_processed": 379,
+  "generated_at": "2026-12-21T09:44:48.900257+08:00",
+  "total_titles_processed": 569,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 2,
+      "match_count": 5,
       "titles": [
+        {
+          "title": "中国短剧为什么会火遍全球",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%9F%AD%E5%89%A7%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E7%81%AB%E9%81%8D%E5%85%A8%E7%90%83",
+          "source": "bilibili 热搜",
+          "ranks": [
+            21,
+            17,
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[02时07分 ~ 09时44分]"
+        },
         {
           "title": "异域采风录｜20多年前韩国人觉得一个人吃饭很尴尬，为什么现在不“尬”了？",
           "url": "https://m.thepaper.cn/newsDetail_forward_34740995",
@@ -19,16 +32,37 @@
           "time_info": "[02时07分 ~ 06时03分]"
         },
         {
-          "title": "中国短剧为什么会火遍全球",
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%9F%AD%E5%89%A7%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E7%81%AB%E9%81%8D%E5%85%A8%E7%90%83",
-          "source": "bilibili 热搜",
+          "title": "孙悟空既然能大闹天宫，为什么在高老庄和天蓬元帅的猪八戒打了半夜还不分胜负？",
+          "url": "https://www.zhihu.com/question/356302539",
+          "source": "知乎",
           "ranks": [
-            21,
-            17
+            10
           ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时07分 ~ 06时03分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时44分"
+        },
+        {
+          "title": "为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？",
+          "url": "https://www.zhihu.com/question/2082119602633552920",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时44分"
+        },
+        {
+          "title": "为什么说美国必然“弃台”",
+          "url": "https://www.toutiao.com/trending/7721420662501572627/",
+          "source": "今日头条",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时44分"
         }
       ]
     }
