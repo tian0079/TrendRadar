@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T09:44:48.900257+08:00",
-  "total_titles_processed": 569,
+  "generated_at": "2026-12-21T16:07:55.813785+08:00",
+  "total_titles_processed": 791,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 5,
+      "match_count": 9,
       "titles": [
         {
           "title": "中国短剧为什么会火遍全球",
@@ -21,6 +21,18 @@
           "time_info": "[02时07分 ~ 09时44分]"
         },
         {
+          "title": "为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？",
+          "url": "https://www.zhihu.com/question/2082119602633552920",
+          "source": "知乎",
+          "ranks": [
+            12,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时44分 ~ 16时07分]"
+        },
+        {
           "title": "异域采风录｜20多年前韩国人觉得一个人吃饭很尴尬，为什么现在不“尬”了？",
           "url": "https://m.thepaper.cn/newsDetail_forward_34740995",
           "source": "澎湃新闻",
@@ -32,26 +44,59 @@
           "time_info": "[02时07分 ~ 06时03分]"
         },
         {
+          "title": "为什么哈尔滨会出现龙头企业收购濒死病猪的丑闻？他们不怕出事吗？",
+          "url": "https://www.zhihu.com/question/2116066045672870236",
+          "source": "知乎",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时07分"
+        },
+        {
           "title": "孙悟空既然能大闹天宫，为什么在高老庄和天蓬元帅的猪八戒打了半夜还不分胜负？",
           "url": "https://www.zhihu.com/question/356302539",
           "source": "知乎",
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时44分"
         },
         {
-          "title": "为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？",
-          "url": "https://www.zhihu.com/question/2082119602633552920",
-          "source": "知乎",
+          "title": "为什么睡够8小时还是疲惫",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9D%A1%E5%A4%9F8%E5%B0%8F%E6%97%B6%E8%BF%98%E6%98%AF%E7%96%B2%E6%83%AB",
+          "source": "百度热搜",
           "ranks": [
-            12
+            14
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "09时44分"
+          "time_info": "16时07分"
+        },
+        {
+          "title": "《复联 3》和《复联 5》都是全员战败收场，为什么感觉这次的观感差了很多？",
+          "url": "https://www.zhihu.com/question/2117953211399266703",
+          "source": "知乎",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时07分"
+        },
+        {
+          "title": "上海交通委称新规后运力供应基本充足，市民却反馈打车难，市民体感和监控数据为什么有这么大的差异？",
+          "url": "https://www.zhihu.com/question/2118300180588131292",
+          "source": "知乎",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时07分"
         },
         {
           "title": "为什么说美国必然“弃台”",
@@ -60,7 +105,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时44分"
         }
