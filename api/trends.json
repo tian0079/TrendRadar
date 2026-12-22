@@ -1,122 +1,44 @@
 {
-  "generated_at": "2026-12-22T16:14:03.454146+08:00",
-  "total_titles_processed": 740,
+  "generated_at": "2026-12-23T00:22:01.504287+08:00",
+  "total_titles_processed": 308,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 10,
+      "match_count": 3,
       "titles": [
         {
-          "title": "65年来头一遭，联合国为什么连个秘书长都选不出来？｜907编辑部",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34753799",
-          "source": "澎湃新闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[16时13分 ~ 16时14分]"
-        },
-        {
-          "title": "夜读｜有了B站“速成课”，为什么还要读大学",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34751954",
-          "source": "澎湃新闻",
-          "ranks": [
-            12,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时26分 ~ 16时14分]"
-        },
-        {
-          "title": "《潜伏》中余则成最后学鸡叫为什么不怕被发现？",
-          "url": "https://www.zhihu.com/question/2108896329112069204",
+          "title": "为什么印度小吃摊的卫生看起来那么糟，很多国人去吃了闹肚子，可是印度人却不受影响？",
+          "url": "https://www.zhihu.com/question/2060535612919363451",
           "source": "知乎",
           "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        },
-        {
-          "title": "我们为什么弄丢了十几年的朋友",
-          "url": "https://www.baidu.com/s?wd=%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BC%84%E4%B8%A2%E4%BA%86%E5%8D%81%E5%87%A0%E5%B9%B4%E7%9A%84%E6%9C%8B%E5%8F%8B",
-          "source": "百度热搜",
-          "ranks": [
-            10
+            7
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时13分 ~ 16时14分]"
+          "time_info": "[00时21分 ~ 00时22分]"
+        },
+        {
+          "title": "你为什么喜欢一代蜘蛛侠（托比马奎尔）?",
+          "url": "https://www.zhihu.com/question/339405615",
+          "source": "知乎",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时21分 ~ 00时22分]"
         },
         {
           "title": "为什么杜兰特会被耐克放弃",
           "url": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9D%9C%E5%85%B0%E7%89%B9%E4%BC%9A%E8%A2%AB%E8%80%90%E5%85%8B%E6%94%BE%E5%BC%83",
           "source": "bilibili 热搜",
           "ranks": [
-            26
+            27
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时13分 ~ 16时14分]"
-        },
-        {
-          "title": "为什么在公司里，大家宁愿工资少一点，也不愿意做部门负责人呢？",
-          "url": "https://www.zhihu.com/question/2101030521149067423",
-          "source": "知乎",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时26分"
-        },
-        {
-          "title": "为什么哈尔滨会出现龙头企业收购濒死病猪的丑闻？他们不怕出事吗？",
-          "url": "https://www.zhihu.com/question/2116066045672870236",
-          "source": "知乎",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时26分"
-        },
-        {
-          "title": "2026 年你心中的年度 top 10 剧集是哪些？为什么？",
-          "url": "https://www.zhihu.com/question/2111053813142517378",
-          "source": "知乎",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时26分"
-        },
-        {
-          "title": "为什么今天仍有很多人认为 Win11 很垃圾？",
-          "url": "https://www.zhihu.com/question/2097118376837620745",
-          "source": "知乎",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        },
-        {
-          "title": "冬至为什么要吃饺子",
-          "url": "https://www.toutiao.com/trending/7721564830595022867/",
-          "source": "今日头条",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时26分"
+          "time_info": "[00时21分 ~ 00时22分]"
         }
       ]
     }
