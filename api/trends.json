@@ -1,44 +1,69 @@
 {
-  "generated_at": "2026-12-23T00:22:01.504287+08:00",
-  "total_titles_processed": 308,
+  "generated_at": "2026-12-23T05:47:06.323590+08:00",
+  "total_titles_processed": 437,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 3,
+      "match_count": 5,
       "titles": [
         {
           "title": "为什么印度小吃摊的卫生看起来那么糟，很多国人去吃了闹肚子，可是印度人却不受影响？",
           "url": "https://www.zhihu.com/question/2060535612919363451",
           "source": "知乎",
           "ranks": [
-            7
+            7,
+            8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时21分 ~ 00时22分]"
+          "appearance_count": 4,
+          "time_info": "[00时21分 ~ 05时47分]"
         },
         {
           "title": "你为什么喜欢一代蜘蛛侠（托比马奎尔）?",
           "url": "https://www.zhihu.com/question/339405615",
           "source": "知乎",
           "ranks": [
-            14
+            14,
+            7
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时21分 ~ 00时22分]"
+          "appearance_count": 4,
+          "time_info": "[00时21分 ~ 05时47分]"
         },
         {
           "title": "为什么杜兰特会被耐克放弃",
           "url": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9D%9C%E5%85%B0%E7%89%B9%E4%BC%9A%E8%A2%AB%E8%80%90%E5%85%8B%E6%94%BE%E5%BC%83",
           "source": "bilibili 热搜",
           "ranks": [
+            27,
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时21分 ~ 05时47分]"
+        },
+        {
+          "title": "国宴为什么不能吃汤面？",
+          "url": "https://www.zhihu.com/question/2039258144304583331",
+          "source": "知乎",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时46分 ~ 05时47分]"
+        },
+        {
+          "title": "为什么很多女性抗拒妇科检查",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BE%88%E5%A4%9A%E5%A5%B3%E6%80%A7%E6%8A%97%E6%8B%92%E5%A6%87%E7%A7%91%E6%A3%80%E6%9F%A5&t=31&band_rank=27&Refer=top",
+          "source": "微博",
+          "ranks": [
             27
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[00时21分 ~ 00时22分]"
+          "time_info": "[05时46分 ~ 05时47分]"
         }
       ]
     }
