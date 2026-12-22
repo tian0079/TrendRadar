@@ -1,29 +1,41 @@
 {
-  "generated_at": "2026-12-22T02:26:22.018427+08:00",
-  "total_titles_processed": 311,
+  "generated_at": "2026-12-22T09:08:47.961638+08:00",
+  "total_titles_processed": 499,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 5,
+      "match_count": 7,
       "titles": [
         {
-          "title": "为什么在公司里，大家宁愿工资少一点，也不愿意做部门负责人呢？",
-          "url": "https://www.zhihu.com/question/2101030521149067423",
+          "title": "《潜伏》中余则成最后学鸡叫为什么不怕被发现？",
+          "url": "https://www.zhihu.com/question/2108896329112069204",
           "source": "知乎",
           "ranks": [
-            7
+            5
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "02时26分"
+          "time_info": "09时08分"
         },
         {
           "title": "夜读｜有了B站“速成课”，为什么还要读大学",
           "url": "https://m.thepaper.cn/newsDetail_forward_34751954",
           "source": "澎湃新闻",
           "ranks": [
-            12
+            12,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时26分 ~ 09时08分]"
+        },
+        {
+          "title": "为什么在公司里，大家宁愿工资少一点，也不愿意做部门负责人呢？",
+          "url": "https://www.zhihu.com/question/2101030521149067423",
+          "source": "知乎",
+          "ranks": [
+            7
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -50,6 +62,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时26分"
+        },
+        {
+          "title": "为什么今天仍有很多人认为 Win11 很垃圾？",
+          "url": "https://www.zhihu.com/question/2097118376837620745",
+          "source": "知乎",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
         },
         {
           "title": "冬至为什么要吃饺子",
