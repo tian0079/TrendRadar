@@ -1,12 +1,23 @@
 {
-  "generated_at": "2026-12-23T05:47:06.323590+08:00",
-  "total_titles_processed": 437,
+  "generated_at": "2026-12-23T09:55:09.196036+08:00",
+  "total_titles_processed": 619,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 5,
+      "match_count": 7,
       "titles": [
+        {
+          "title": "为什么中国人能占据着世界最好的一块土地？",
+          "url": "https://www.zhihu.com/question/623567368",
+          "source": "知乎",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时54分 ~ 09时55分]"
+        },
         {
           "title": "为什么印度小吃摊的卫生看起来那么糟，很多国人去吃了闹肚子，可是印度人却不受影响？",
           "url": "https://www.zhihu.com/question/2060535612919363451",
@@ -42,6 +53,17 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[00时21分 ~ 05时47分]"
+        },
+        {
+          "title": "从“扶贫中”到“你为什么不知道”：信息差如何变成评判权",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34752971",
+          "source": "澎湃新闻",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时54分 ~ 09时55分]"
         },
         {
           "title": "国宴为什么不能吃汤面？",
