@@ -1,44 +1,92 @@
 {
-  "generated_at": "2026-12-25T00:57:38.114682+08:00",
-  "total_titles_processed": 312,
+  "generated_at": "2026-12-25T05:46:03.710630+08:00",
+  "total_titles_processed": 422,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 8,
+      "match_count": 9,
       "titles": [
-        {
-          "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
-          "url": "https://www.zhihu.com/question/2119392097870540933",
-          "source": "知乎",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
         {
           "title": "从瑞幸到大宝，沈阳保洁大叔的时尚大片为什么如此出圈？为什么有些人不穿奢侈品也能自带贵气？",
           "url": "https://www.zhihu.com/question/2118789949931774972",
           "source": "知乎",
           "ranks": [
-            4
+            4,
+            7
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
+          "appearance_count": 3,
+          "time_info": "[00时57分 ~ 05时46分]"
+        },
+        {
+          "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
+          "url": "https://www.zhihu.com/question/2119392097870540933",
+          "source": "知乎",
+          "ranks": [
+            2,
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时57分 ~ 05时46分]"
+        },
+        {
+          "title": "雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？",
+          "url": "https://www.zhihu.com/question/2119409275697227471",
+          "source": "知乎",
+          "ranks": [
+            10,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时57分 ~ 05时46分]"
         },
         {
           "title": "尼康光刻机为什么被阿斯麦尔超越了",
           "url": "https://www.toutiao.com/trending/7722828906352348735/",
           "source": "今日头条",
           "ranks": [
-            7
+            7,
+            25
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
+          "appearance_count": 3,
+          "time_info": "[00时57分 ~ 05时46分]"
+        },
+        {
+          "title": "这届年轻人为什么偏爱只工作不上班",
+          "url": "https://www.toutiao.com/trending/7722775153545068554/",
+          "source": "今日头条",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时57分 ~ 05时46分]"
+        },
+        {
+          "title": "为什么 NBA 有那么多录像分析师出身的主教练，而王仕鹏却认为「录像分析师当主教练纯胡闹」呢？",
+          "url": "https://www.zhihu.com/question/2119378883162268143",
+          "source": "知乎",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时57分 ~ 05时46分]"
+        },
+        {
+          "title": "为什么国内视频网站都极力推广 pc 客户端，而 YouTube 却不那么做?",
+          "url": "https://www.zhihu.com/question/23046068",
+          "source": "知乎",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时45分 ~ 05时46分]"
         },
         {
           "title": "为什么托比版蜘蛛侠零差评",
@@ -52,44 +100,11 @@
           "time_info": "00时57分"
         },
         {
-          "title": "雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？",
-          "url": "https://www.zhihu.com/question/2119409275697227471",
-          "source": "知乎",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
           "title": "为什么国内动物园很少引进北美的代表性动物？",
           "url": "https://www.zhihu.com/question/2115767014736384987",
           "source": "知乎",
           "ranks": [
             12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "这届年轻人为什么偏爱只工作不上班",
-          "url": "https://www.toutiao.com/trending/7722775153545068554/",
-          "source": "今日头条",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "为什么 NBA 有那么多录像分析师出身的主教练，而王仕鹏却认为「录像分析师当主教练纯胡闹」呢？",
-          "url": "https://www.zhihu.com/question/2119378883162268143",
-          "source": "知乎",
-          "ranks": [
-            18
           ],
           "is_new": false,
           "appearance_count": 1,
