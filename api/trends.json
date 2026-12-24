@@ -1,44 +1,88 @@
 {
-  "generated_at": "2026-12-24T17:41:10.286174+08:00",
-  "total_titles_processed": 876,
+  "generated_at": "2026-12-25T00:57:38.114682+08:00",
+  "total_titles_processed": 312,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 10,
+      "match_count": 8,
       "titles": [
         {
-          "title": "为什么 DeepSeek Harness 热门插件 DSH Go 作者被 GitHub 封号？有解决办法吗？",
-          "url": "https://www.zhihu.com/question/2119188461471256601",
+          "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
+          "url": "https://www.zhihu.com/question/2119392097870540933",
           "source": "知乎",
           "ranks": [
-            3
+            2
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "10时05分"
+          "time_info": "00时57分"
         },
         {
-          "title": "为什么古人名字可以叫夫差、勾践、庆忌、要离，和现在名字完全不一样？",
-          "url": "https://www.zhihu.com/question/28484391",
+          "title": "从瑞幸到大宝，沈阳保洁大叔的时尚大片为什么如此出圈？为什么有些人不穿奢侈品也能自带贵气？",
+          "url": "https://www.zhihu.com/question/2118789949931774972",
           "source": "知乎",
           "ranks": [
             4
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "10时05分"
+          "time_info": "00时57分"
         },
         {
-          "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
-          "url": "https://www.zhihu.com/question/2119392097870540933",
-          "source": "知乎",
+          "title": "尼康光刻机为什么被阿斯麦尔超越了",
+          "url": "https://www.toutiao.com/trending/7722828906352348735/",
+          "source": "今日头条",
           "ranks": [
             7
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时40分 ~ 17时41分]"
+          "appearance_count": 1,
+          "time_info": "00时57分"
+        },
+        {
+          "title": "为什么托比版蜘蛛侠零差评",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%89%98%E6%AF%94%E7%89%88%E8%9C%98%E8%9B%9B%E4%BE%A0%E9%9B%B6%E5%B7%AE%E8%AF%84",
+          "source": "bilibili 热搜",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时57分"
+        },
+        {
+          "title": "雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？",
+          "url": "https://www.zhihu.com/question/2119409275697227471",
+          "source": "知乎",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时57分"
+        },
+        {
+          "title": "为什么国内动物园很少引进北美的代表性动物？",
+          "url": "https://www.zhihu.com/question/2115767014736384987",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时57分"
+        },
+        {
+          "title": "这届年轻人为什么偏爱只工作不上班",
+          "url": "https://www.toutiao.com/trending/7722775153545068554/",
+          "source": "今日头条",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时57分"
         },
         {
           "title": "为什么 NBA 有那么多录像分析师出身的主教练，而王仕鹏却认为「录像分析师当主教练纯胡闹」呢？",
@@ -48,74 +92,8 @@
             18
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时40分 ~ 17时41分]"
-        },
-        {
-          "title": "为什么很多人会惊讶于东北人经常吃海鲜？",
-          "url": "https://www.zhihu.com/question/2086021126266818630",
-          "source": "知乎",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时40分 ~ 17时41分]"
-        },
-        {
-          "title": "这届年轻人为什么偏爱只工作不上班",
-          "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%B1%8A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%8F%E7%88%B1%E5%8F%AA%E5%B7%A5%E4%BD%9C%E4%B8%8D%E4%B8%8A%E7%8F%AD",
-          "source": "百度热搜",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时40分 ~ 17时41分]"
-        },
-        {
-          "title": "董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？",
-          "url": "https://www.zhihu.com/question/2040848980054111703",
-          "source": "知乎",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时09分"
-        },
-        {
-          "title": "1950年的长津湖为什么那么冷",
-          "url": "https://www.toutiao.com/trending/7722262310018007059/",
-          "source": "今日头条",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时09分"
-        },
-        {
-          "title": "1950年的长津湖为什么那么冷",
-          "url": "https://www.baidu.com/s?wd=1950%E5%B9%B4%E7%9A%84%E9%95%BF%E6%B4%A5%E6%B9%96%E4%B8%BA%E4%BB%80%E4%B9%88%E9%82%A3%E4%B9%88%E5%86%B7",
-          "source": "百度热搜",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时45分"
-        },
-        {
-          "title": "我们为什么开始认真对待节气",
-          "url": "https://www.toutiao.com/trending/7721896760397889586/",
-          "source": "今日头条",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时45分"
+          "time_info": "00时57分"
         }
       ]
     }
