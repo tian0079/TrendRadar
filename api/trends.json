@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:07:54.211510+08:00",
-  "total_titles_processed": 314,
+  "generated_at": "2026-12-26T05:46:47.325455+08:00",
+  "total_titles_processed": 432,
   "failed_sources": [],
   "trends": [
     {
@@ -12,11 +12,12 @@
           "url": "https://www.zhihu.com/question/2027084210247147995",
           "source": "知乎",
           "ranks": [
-            18
+            18,
+            13
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时07分"
+          "appearance_count": 2,
+          "time_info": "[00时07分 ~ 05时46分]"
         }
       ]
     }
