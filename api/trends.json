@@ -1,23 +1,37 @@
 {
-  "generated_at": "2026-12-26T10:00:00.935056+08:00",
-  "total_titles_processed": 607,
-  "failed_sources": [],
+  "generated_at": "2026-12-26T16:01:06.383995+08:00",
+  "total_titles_processed": 831,
+  "failed_sources": [
+    "weibo"
+  ],
   "trends": [
     {
       "keyword_group": "冷知识 趣味科普 为什么 原理 冷门 趣闻 未解之谜",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
+        {
+          "title": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？",
+          "url": "https://www.zhihu.com/question/2033307761728075474",
+          "source": "知乎",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[16时00分 ~ 16时01分]"
+        },
         {
           "title": "为什么充电宝标称 10000mAh，却连一台 4500mAh 的手机都充不满两次？",
           "url": "https://www.zhihu.com/question/2027084210247147995",
           "source": "知乎",
           "ranks": [
             18,
-            13
+            13,
+            19
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时07分 ~ 05时46分]"
+          "appearance_count": 4,
+          "time_info": "[00时07分 ~ 16时01分]"
         }
       ]
     }
